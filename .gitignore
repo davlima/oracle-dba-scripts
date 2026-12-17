@@ -49,9 +49,11 @@ tnsnames.ora
 listener.ora
 sqlnet.ora
 
-# Temporary Files
+# Temporary Files & Archives
 *.tmp
 *.temp
+*.zip
+.bash_history
 *~
 *.swp
 *.swo
